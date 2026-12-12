@@ -69,3 +69,14 @@ I would like to improve PULSEFIT further by adding more detailed fitness insight
 About
 
 PULSEFIT is a personal learning project built as part of my journey into full-stack web development.
+## Screenshots
+
+### Login Page
+![PULSEFIT Login](screenshots/login.png)
+
+### Dashboard
+![PULSEFIT Dashboard](screenshots/dashboard.png)
+
+### Registration
+![PULSEFIT Workout History](screenshots/Registration.png)
+
