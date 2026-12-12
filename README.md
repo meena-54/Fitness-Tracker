@@ -72,11 +72,11 @@ PULSEFIT is a personal learning project built as part of my journey into full-st
 ## Screenshots
 
 ### Login Page
-![PULSEFIT Login](screenshots/login.png)
+![PULSEFIT Login](fitness-tracker login.png)
 
 ### Dashboard
-![PULSEFIT Dashboard](screenshots/dashboard.png)
+![PULSEFIT Dashboard](fitness-tracker dashboard.jpeg)
 
 ### Registration
-![PULSEFIT Workout History](screenshots/Registration.png)
+![PULSEFIT Workout History](fitness-tracker registration.png)
 
